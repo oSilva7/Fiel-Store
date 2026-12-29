@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FIEL STORE | Vista a paixão</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">FIEL<span>STORE.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Abrir menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Nossa história</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li>
+                    <a href="#produtos" class="nav-button">
+                        Sacola <span id="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <p class="eyebrow">SPORT CLUB CORINTHIANS PAULISTA • DESDE 1910</p>
+
+                <h1>Mais que uma camisa.<br>
+                    <span>Uma história.</span>
+                </h1>
+
+                <p class="hero-description">
+                    A paixão que atravessa gerações, representa milhões
+                    e nunca abandona o seu povo. Vista o manto da Fiel.
+                </p>
+
+                <a href="#produtos" class="main-button">
+                    Conheça a coleção <span>→</span>
+                </a>
+            </div>
+
+            <div class="hero-bottom">
+                <span>VAI CORINTHIANS</span>
+                <span>DESDE 1910 • ATÉ O FIM</span>
+            </div>
+        </section>
+
+        <section class="about" id="sobre">
+            <div class="section-tag">01 — NOSSA IDENTIDADE</div>
+
+            <h2>Uma paixão que não se explica.<br>
+                <span>Se vive.</span>
+            </h2>
+
+            <p>
+                O Corinthians é mais do que futebol. É tradição,
+                resistência e uma torcida que nunca deixa de acreditar.
+                A FIEL STORE nasce para celebrar essa paixão e levar
+                um pouco dessa história para o seu dia a dia.
+            </p>
+
+            <div class="about-stats">
+                <div>
+                    <strong>1910</strong>
+                    <span>O início de tudo</span>
+                </div>
+                <div>
+                    <strong>FIEL</strong>
+                    <span>Uma torcida diferente</span>
+                </div>
+                <div>
+                    <strong>ETERNO</strong>
+                    <span>Um amor sem divisão</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="services" id="produtos">
+            <div class="section-tag">02 — COLEÇÃO FIEL STORE</div>
+
+            <div class="products-heading">
+                <div>
+                    <h2>Vista o manto.<br>
+                        <span>Carregue a história.</span>
+                    </h2>
+                </div>
+
+                <p>Produtos selecionados para quem carrega o Timão no peito.</p>
+            </div>
+
+            <div class="service-grid">
+
+                <article class="service-card">
+                    <div class="product-image">
+                        <span class="product-label">RETRÔ</span>
+                        <img src="imagens/retro.jpg"
+                            alt="Camisa retrô do Corinthians">
+                    </div>
+
+                    <div class="product-info">
+                        <span class="service-number">01 / CAMISAS</span>
+                        <h3>Camisa Corinthians Retrô</h3>
+                        <p>Um clássico que representa a história alvinegra.</p>
+                        <div class="product-bottom">
+                            <strong>R$ 149,90</strong>
+                            <button class="add-button adicionar-carrinho"
+                                data-id="1">Adicionar +</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="product-image">
+                        <span class="product-label">COLEÇÃO</span>
+                        <img src="imagens/2025.jpg"
+                            alt="Camisa Corinthians 2025">
+                    </div>
+
+                    <div class="product-info">
+                        <span class="service-number">02 / CAMISAS</span>
+                        <h3>Camisa Corinthians 2025</h3>
+                        <p>O manto alvinegro para acompanhar o Timão.</p>
+                        <div class="product-bottom">
+                            <strong>R$ 199,90</strong>
+                            <button class="add-button adicionar-carrinho"
+                                data-id="2">Adicionar +</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="product-image">
+                        <span class="product-label">EXCLUSIVO</span>
+                        <img src="imagens/images.jpg"
+                            alt="Jaqueta Corinthians">
+                    </div>
+
+                    <div class="product-info">
+                        <span class="service-number">03 / VESTUÁRIO</span>
+                        <h3>Jaqueta Corinthians</h3>
+                        <p>Estilo alvinegro para qualquer ocasião.</p>
+                        <div class="product-bottom">
+                            <strong>R$ 299,90</strong>
+                            <button class="add-button adicionar-carrinho"
+                                data-id="3">Adicionar +</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="cart-area" id="carrinho">
+                <div class="cart-heading">
+                    <div>
+                        <span class="section-tag">03 — SUA ESCOLHA</span>
+                        <h2>Sua <span>sacola.</span></h2>
+                    </div>
+                    <span id="cart-total-items">0 itens</span>
+                </div>
+
+                <div id="cart-items">
+                    <p class="empty-cart">Sua sacola ainda está vazia.</p>
+                </div>
+
+                <div class="cart-footer">
+                    <span>Total</span>
+                    <strong id="cart-total">R$ 0,00</strong>
+                </div>
+
+                <button class="checkout-button" id="checkout-button">
+                    Finalizar pedido →
+                </button>
+            </div>
+        </section>
+
+        <section class="contact" id="contato">
+            <div class="section-tag">04 — AQUI É CORINTHIANS</div>
+
+            <h2>Não é só futebol.<br>
+                <span>É coisa de Fiel.</span>
+            </h2>
+
+            <p>
+                Uma história construída por milhões de corações.
+                Faça parte dessa paixão.
+            </p>
+
+            <a href="#produtos" class="main-button">
+                Escolha seu manto →
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <a href="#" class="logo">FIEL<span>STORE.</span></a>
+        <p>© <span id="year"></span> FIEL STORE. Projeto demonstrativo.</p>
+        <span class="footer-slogan">VAI CORINTHIANS.</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
